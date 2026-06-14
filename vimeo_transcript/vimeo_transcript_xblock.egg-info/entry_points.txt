@@ -1,0 +1,2 @@
+[xblock.v1]
+vimeo_transcript = vimeo_transcript.vimeo_transcript:VimeoTranscriptXBlock

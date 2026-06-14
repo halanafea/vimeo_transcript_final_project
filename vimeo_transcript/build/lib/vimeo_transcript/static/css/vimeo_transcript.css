@@ -1,0 +1,9 @@
+/* CSS for VimeoTranscriptXBlock */
+
+.vimeo_transcript_block .count {
+    font-weight: bold;
+}
+
+.vimeo_transcript_block p {
+    cursor: pointer;
+}

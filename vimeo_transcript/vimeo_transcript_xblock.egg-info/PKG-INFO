@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: vimeo_transcript-xblock
+Version: 0.1
+Summary: vimeo_transcript XBlock
+License: UNKNOWN
+Requires-Dist: XBlock
+Requires-Dist: requests
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: summary

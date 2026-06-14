@@ -1,0 +1,13 @@
+setup.py
+vimeo_transcript/__init__.py
+vimeo_transcript/vimeo_transcript.py
+vimeo_transcript/static/README.txt
+vimeo_transcript/static/css/vimeo_transcript.css
+vimeo_transcript/static/html/vimeo_transcript.html
+vimeo_transcript/static/js/src/vimeo_transcript.js
+vimeo_transcript_xblock.egg-info/PKG-INFO
+vimeo_transcript_xblock.egg-info/SOURCES.txt
+vimeo_transcript_xblock.egg-info/dependency_links.txt
+vimeo_transcript_xblock.egg-info/entry_points.txt
+vimeo_transcript_xblock.egg-info/requires.txt
+vimeo_transcript_xblock.egg-info/top_level.txt
